@@ -5,6 +5,8 @@
 {{ $modelName := .modelName | default "" }}
 {{ $offers := (site.Data.ofertas).offers | default dict }}
 {{ $offer := index $offers $sku | default dict }}
+{{ $allowBuyNew := true }}
+{{ if isset . "allowBuyNew" }}{{ $allowBuyNew = .allowBuyNew }}{{ end }}
 {{ if partial "offer_is_reliable.html" $offer }}
   {{ $price := index $offer "sale_price" | default "" }}
   {{ $currency := index $offer "sale_price_currency" | default "EUR" }}
@@ -41,36 +43,40 @@
       <small class="muted">Confirma modelo, variante y encaje antes de comprar.</small>
     </div>
   {{ else }}
-    {{ $newSku := .modelNewSku | default "" }}
-    {{ $newOffer := index $offers $newSku | default dict }}
-    {{ $newUrl := "" }}
-    {{ if partial "offer_is_reliable.html" $newOffer }}
-      {{ $newUrl = (index $newOffer "url") | default "" }}
-    {{ end }}
-    {{ $newLabel := printf "Ver %s nuevo en AliExpress" $modelName }}
-    {{ if not $newUrl }}
-      {{ $verticalKey := .verticalKey | default "aspiradores" }}
-      {{ with site.Data.vertical_defaults }}
-        {{ with index . $verticalKey }}
-          {{ $newUrl = (index . "buy_new_url") | default "" }}
-          {{ with index . "buy_new_label" }}{{ $newLabel = . }}{{ end }}
+    {{ if not $allowBuyNew }}
+      <p class="muted small">No tenemos un enlace a un recambio compatible confirmado para esta referencia.</p>
+    {{ else }}
+      {{ $newSku := .modelNewSku | default "" }}
+      {{ $newOffer := index $offers $newSku | default dict }}
+      {{ $newUrl := "" }}
+      {{ if partial "offer_is_reliable.html" $newOffer }}
+        {{ $newUrl = (index $newOffer "url") | default "" }}
+      {{ end }}
+      {{ $newLabel := printf "Ver %s nuevo en AliExpress" $modelName }}
+      {{ if not $newUrl }}
+        {{ $verticalKey := .verticalKey | default "aspiradores" }}
+        {{ with site.Data.vertical_defaults }}
+          {{ with index . $verticalKey }}
+            {{ $newUrl = (index . "buy_new_url") | default "" }}
+            {{ with index . "buy_new_label" }}{{ $newLabel = . }}{{ end }}
+          {{ end }}
         {{ end }}
       {{ end }}
-    {{ end }}
-    {{ if $newUrl }}
-      <div class="offer-action">
-        <p class="muted small">No tenemos un recambio compatible confirmado para esta referencia.</p>
-        <a class="{{ .class | default "btn-buy" }} btn-buy--new" href="{{ $newUrl }}"
-           rel="nofollow sponsored noopener" target="_blank"
-           data-affiliate-click data-affiliate-sku="{{ $newSku }}"
-           data-affiliate-category="nuevo" data-affiliate-model="{{ $modelName }}"
-           data-affiliate-placement="buy-new-fallback">
-        {{ $newLabel }}
-        </a>
-        <small class="muted">Alternativa: compara el precio del modelo completo.</small>
-      </div>
-    {{ else }}
-      <p class="muted small">No tenemos un enlace a un recambio compatible confirmado para esta referencia.</p>
+      {{ if $newUrl }}
+        <div class="offer-action">
+          <p class="muted small">No tenemos un recambio compatible confirmado para esta referencia.</p>
+          <a class="{{ .class | default "btn-buy" }} btn-buy--new" href="{{ $newUrl }}"
+             rel="nofollow sponsored noopener" target="_blank"
+             data-affiliate-click data-affiliate-sku="{{ $newSku }}"
+             data-affiliate-category="nuevo" data-affiliate-model="{{ $modelName }}"
+             data-affiliate-placement="buy-new-fallback">
+          {{ $newLabel }}
+          </a>
+          <small class="muted">Alternativa: compara el precio del modelo completo.</small>
+        </div>
+      {{ else }}
+        <p class="muted small">No tenemos un enlace a un recambio compatible confirmado para esta referencia.</p>
+      {{ end }}
     {{ end }}
   {{ end }}
 {{ end }}
