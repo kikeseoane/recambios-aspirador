@@ -57,7 +57,7 @@
     {{- $seoTitle = printf "%s: recambios y compatibilidad" .Title -}}
 
   {{- else if and (eq .Type "marcas") .Params.brandKey -}}
-    {{- $seoTitle = printf "Aspiradores %s: modelos y recambios" .Title -}}
+    {{- $seoTitle = printf "Recambios para aspiradores %s: modelos y compatibilidad" .Title -}}
 
   {{- else if eq .Section "guias" -}}
     {{- $seoTitle = printf "%s | guia practica de compra y mantenimiento" .Title -}}
