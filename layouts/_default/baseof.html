@@ -44,7 +44,7 @@
 
   {{- else if and (eq .Type "modelos") (eq .Layout "recambio") -}}
     {{- if eq $catKey "soporte" -}}
-      {{- $seoTitle = printf "Soporte para %s: opciones y compatibilidad" $modelDisplay -}}
+      {{- $seoTitle = printf "Soporte de pared para %s: compatibilidad" $modelDisplay -}}
     {{- else -}}
       {{- $seoTitle = printf "%s %s — precio y compatibilidad (%d)" $catLabel $modelDisplay now.Year -}}
     {{- end -}}
@@ -80,7 +80,11 @@
     {{- $desc = printf "Diagnostica %s con sintomas, causas probables, comprobaciones y el recambio que suele resolver el fallo sin comprar a ciegas." $problemTitle -}}
 
   {{- else if and (eq .Type "modelos") (eq .Layout "recambio") -}}
-    {{- $desc = printf "Compara %s compatibles para %s con precio, foto y enlace directo. Revisa voltaje, encaje y especificaciones antes de comprar." ($catLabel | lower) $modelDisplay -}}
+    {{- if eq $catKey "soporte" -}}
+      {{- $desc = printf "Consulta soportes de pared compatibles con %s y comprueba la forma de fijacion y el encaje con tu variante antes de elegir." $modelDisplay -}}
+    {{- else -}}
+      {{- $desc = printf "Compara %s compatibles para %s con precio, foto y enlace directo. Revisa voltaje, encaje y especificaciones antes de comprar." ($catLabel | lower) $modelDisplay -}}
+    {{- end -}}
 
   {{- else if and (eq .Type "modelos") (eq .Layout "problemas") -}}
     {{- $desc = printf "Síntomas y causas habituales de %s, con comprobaciones y opciones de reparación antes de cambiar piezas." .Title -}}
