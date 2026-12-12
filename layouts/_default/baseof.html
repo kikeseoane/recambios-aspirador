@@ -87,7 +87,8 @@
     {{- end -}}
 
   {{- else if and (eq .Type "modelos") (eq .Layout "problemas") -}}
-    {{- $desc = printf "Síntomas y causas habituales de %s, con comprobaciones y opciones de reparación antes de cambiar piezas." .Title -}}
+    {{- $modelProblemName := replace .Title "Problemas frecuentes de " "" -}}
+    {{- $desc = printf "Consulta los problemas habituales de %s, sus síntomas y causas, con comprobaciones y opciones de reparación antes de cambiar piezas." $modelProblemName -}}
 
   {{- else if and (eq .Type "modelos") .Params.brandKey -}}
     {{- $desc = printf "Explora las categorías de recambio y los problemas habituales de %s. Comprueba serie, encaje y referencia antes de elegir una pieza." .Title -}}
