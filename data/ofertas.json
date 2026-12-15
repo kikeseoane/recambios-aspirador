@@ -9,7 +9,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "bosch unlimited serie 6 pet accessory",
       "fallback_search_label": "Buscar accesorios para Bosch Unlimited Serie 6",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -39,7 +39,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "bosch-bosch-unlimited-serie-6-bateria-bat-high": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -2701,11 +2701,11 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "rowenta 11.60 roller",
       "fallback_search_label": "Buscar cepillo para Rowenta X-Force Flex 11.60",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "ai_validation_status": "validated",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "02cac98fd55f368b",
         "02cda5716b165528",
@@ -5799,213 +5799,6 @@
       "live_check_strikes": 0,
       "debug_refresh_failure_stage": "no_candidate_after_exact_and_relaxed"
     },
-    "cecotec-rockstar-1500-accesorios-acc-kit-accessory": {
-      "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
-      "badges": [
-        "RELLENAR_BADGES"
-      ],
-      "url": "",
-      "match_type": "fallback_buy_new",
-      "fallback_search_query": "cecotec 1500 accessory",
-      "fallback_search_label": "Buscar accesorios para Rockstar 1500",
-      "updated_at": "2026-10-16",
-      "compatibility_status": "fallback_buy_new",
-      "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "last_attempted_at": "2026-10-16",
-      "ai_rejected_candidate_fingerprints": [
-        "054fa08310a65bd4",
-        "1264d12d1862272c",
-        "13b29659ab81ec6d",
-        "1f478297b64062b8",
-        "22a1a55c3ab647a4",
-        "2432f63ed568cd6b",
-        "2d890889b673bb01",
-        "42a1df7c7aa98714",
-        "46d2a6c769ef5cf2",
-        "5714beb72d77b68e",
-        "687ce61912d77107",
-        "6ff9ab7f1f3cd26d",
-        "7a78ce71c5694c56",
-        "7e618727af25890a",
-        "8286d4e1f4c6845f",
-        "a670233577192dc7",
-        "ce08423fc4115d25",
-        "d6f1365809a2eec6",
-        "e1296fb350ad4ff5",
-        "e886aa4664034551",
-        "ea9bf260a338361d",
-        "ef0b516a8446434c",
-        "efba11a725f9ec98",
-        "fe147a5e1e6bbe0c"
-      ],
-      "ai_validation_status": "validated",
-      "ai_validation_reason": "The user is looking for an accessory kit for the Cecotec Rockstar 1500. Candidate 1 is a Cecotec Conga Rockstar Micro+ which is a compatible model, and the title mentions 'accessory' and 'kit' (implied by 'boquillas y cepillos'). The other candidates are identical to candidate 1 and do not offer a better match.",
-      "ai_validation_model": "gemini-2.5-flash-lite",
-      "ai_validation_at": "2026-05-20",
-      "ai_validation_candidate_fingerprint": "0edafaead0180c78",
-      "last_verified_at": "2026-10-13",
-      "live_check_last": "alive:item_page",
-      "live_check_strikes": 0,
-      "needs_url": true,
-      "debug_last_query": "cecotec 1500 accessory",
-      "debug_model_tokens": [
-        "1500",
-        "rockstar"
-      ],
-      "debug_must_include": [
-        "1500",
-        "accessory",
-        "kit"
-      ],
-      "debug_must_not_include": [
-        "trigger",
-        "switch",
-        "button",
-        "pcb",
-        "board"
-      ],
-      "debug_specific_item_terms": [
-        "boquillas",
-        "nozzle",
-        "crevice",
-        "cepillos",
-        "brush"
-      ],
-      "debug_relaxed_allowed": true,
-      "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "orphaned": true
-    },
-    "cecotec-rockstar-1500-cargador-charger-eu": {
-      "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
-      "badges": [
-        "RELLENAR_BADGES"
-      ],
-      "url": "",
-      "match_type": "fallback_buy_new",
-      "fallback_search_query": "cecotec 1500 charger",
-      "fallback_search_label": "Buscar cargador para Rockstar 1500",
-      "updated_at": "2026-10-16",
-      "compatibility_status": "fallback_buy_new",
-      "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "last_attempted_at": "2026-10-16",
-      "ai_rejected_candidate_fingerprints": [
-        "33d1793d6944fe34",
-        "6ff43a8d8d7f6964",
-        "f35eea6e8ee087b2"
-      ],
-      "ai_validation_status": "validated",
-      "ai_validation_reason": "Candidate 3 is the best match because it explicitly mentions 'Cecotec Conga Rockstar' and 'Charger Power Adapter'. While it lists '880 6500' as compatible models, the presence of 'Rockstar' and 'Charger' makes it the most relevant option. The other candidates either list different model numbers without mentioning '1500' or are duplicates of each other. The requested part is a charger for the 'Rockstar 1500', and candidate 3 is a charger for a Cecotec Rockstar model.",
-      "ai_validation_model": "gemini-2.5-flash-lite",
-      "ai_validation_at": "2026-05-14",
-      "ai_validation_candidate_fingerprint": "743655a72f7801e2",
-      "last_verified_at": "2026-10-13",
-      "live_check_last": "alive:item_page",
-      "live_check_strikes": 0,
-      "needs_url": true,
-      "debug_last_query": "cecotec 1500 charger",
-      "debug_model_tokens": [
-        "1500",
-        "rockstar"
-      ],
-      "debug_must_include": [
-        "1500",
-        "charger"
-      ],
-      "debug_must_not_include": [
-        "battery",
-        "filter",
-        "trigger",
-        "switch",
-        "button",
-        "dock",
-        "holder",
-        "bracket",
-        "hanger",
-        "wall mount",
-        "storage rack",
-        "battery",
-        "filter",
-        "trigger",
-        "switch",
-        "button",
-        "pcb",
-        "board"
-      ],
-      "debug_specific_item_terms": [
-        "cargador"
-      ],
-      "debug_relaxed_allowed": true,
-      "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "orphaned": true
-    },
-    "cecotec-rockstar-1500-cepillo-brush-roller-main": {
-      "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
-      "badges": [
-        "RELLENAR_BADGES"
-      ],
-      "url": "",
-      "match_type": "fallback_buy_new",
-      "fallback_search_query": "cecotec 1500 roller",
-      "fallback_search_label": "Buscar cepillo para Rockstar 1500",
-      "updated_at": "2026-10-16",
-      "compatibility_status": "fallback_buy_new",
-      "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "last_attempted_at": "2026-10-16",
-      "ai_rejected_candidate_fingerprints": [
-        "09aedc3d71da58c1",
-        "25e36f9b911a1abe",
-        "4c8520f236d22b8b",
-        "5f8ea7eb71520724",
-        "80a1ca7686f8e9e4",
-        "8610c34a0c541b7c",
-        "c94724f1296e1774",
-        "cb1b7ada2484e002"
-      ],
-      "ai_validation_status": "validated",
-      "ai_validation_reason": "Candidate 1 is the best match because it explicitly mentions 'Rodillo/cepillo principal' (main roller/brush) and 'Rockstar 1500' in its title, directly aligning with the requested part and model. It also includes 'Cecotec' which is the correct brand. The other candidates either list a range of models without specifically confirming 1500, or are for a different model entirely (Conga Rockstar Micro+).",
-      "ai_validation_model": "gemini-2.5-flash-lite",
-      "ai_validation_at": "2026-05-14",
-      "ai_validation_candidate_fingerprint": "2b12c4cd91c5f94f",
-      "last_verified_at": "2026-10-13",
-      "live_check_last": "alive:item_page",
-      "live_check_strikes": 0,
-      "needs_url": true,
-      "debug_last_query": "cecotec 1500 roller",
-      "debug_model_tokens": [
-        "1500",
-        "rockstar"
-      ],
-      "debug_must_include": [
-        "1500",
-        "roller"
-      ],
-      "debug_must_not_include": [
-        "battery",
-        "filter",
-        "charger",
-        "trigger",
-        "switch",
-        "button",
-        "battery",
-        "filter",
-        "charger",
-        "trigger",
-        "switch",
-        "button"
-      ],
-      "debug_specific_item_terms": [
-        "rodillo/cepillo",
-        "rodillo",
-        "cepillo",
-        "roller",
-        "brush",
-        "principal",
-        "main"
-      ],
-      "debug_relaxed_allowed": true,
-      "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "orphaned": true
-    },
     "cecotec-rockstar-2000-accesorios-acc-kit-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
       "badges": [
@@ -6410,11 +6203,11 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "cecotec 2000 filter pre",
       "fallback_search_label": "Buscar filtro para Rockstar 2000",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "ai_validation_status": "validated",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "414818d495031f2b",
         "603fb19f8a4d42dc",
@@ -6977,7 +6770,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "cecotec 2500 filter pre",
       "fallback_search_label": "Buscar filtro para Rockstar 2500",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -7011,7 +6804,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "fb44cfe6f7118351"
       ]
@@ -8429,7 +8222,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "dreame t30 roller fluffy",
       "fallback_search_label": "Buscar cepillo para Dreame T30",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -8467,7 +8260,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "49390a337d783032"
       ]
@@ -13040,7 +12833,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "medion robot vacuum cover accessory",
       "fallback_search_label": "Buscar accesorios para Medion Robot Vacuum",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -13060,7 +12853,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "medion-medion-robot-vacuum-accesorios-robot-dust-bag-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -13324,7 +13117,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "medion robot vacuum dock base",
       "fallback_search_label": "Buscar soporte para Medion Robot Vacuum",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "ai_validation_status": "validated",
@@ -13334,7 +13127,7 @@
       "ai_validation_model": "gemini-2.5-flash-lite",
       "ai_validation_at": "2026-05-22",
       "ai_validation_candidate_fingerprint": "689b6e8a70eba493",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "last_verified_at": "2026-10-13",
       "live_check_last": "alive:item_page",
       "live_check_strikes": 0,
@@ -13734,7 +13527,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "philips speedpro filter pre",
       "fallback_search_label": "Buscar filtro para Philips SpeedPro",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -13767,7 +13560,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "philips-philips-speedpro-max-accesorios-acc-kit-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -14069,7 +13862,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "philips speedpro max filter pre",
       "fallback_search_label": "Buscar filtro para Philips SpeedPro Max",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -14103,7 +13896,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "philips-philips-speedpro-max-soporte-dock-wall": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -17103,11 +16896,11 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "rowenta 12.60 roller",
       "fallback_search_label": "Buscar cepillo para Rowenta X-Force Flex 12.60",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "ai_validation_status": "validated",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "10776a2def84739d",
         "52615b655f286ee5",
@@ -17841,7 +17634,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "rowenta 14.60 dock wall",
       "fallback_search_label": "Buscar soporte para Rowenta X-Force Flex 14.60",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -17884,7 +17677,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "eedcc94e5809fd7f"
       ]
@@ -19587,7 +19380,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "tineco s11 battery capacity",
       "fallback_search_label": "Buscar bateria para Tineco Pure One S11",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -19627,7 +19420,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "d3b409d5a49c0ad4",
         "e033ecafb8883559"
@@ -20613,7 +20406,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "xiaomi g11 pet accessory",
       "fallback_search_label": "Buscar accesorios para Xiaomi Vacuum Cleaner G11",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -20642,7 +20435,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "xiaomi-xiaomi-g11-bateria-bat-high": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -21810,7 +21603,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "bissell crosswave filter pre",
       "fallback_search_label": "Buscar filtro para Bissell CrossWave",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -21844,7 +21637,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "97799e598ad08956"
       ]
@@ -22055,7 +21848,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "bissell iconpet charger",
       "fallback_search_label": "Buscar cargador para Bissell IconPet",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -22095,7 +21888,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "82d278d15982868b"
       ]
@@ -25154,7 +24947,7 @@
       "fallback_search_label": "Buscar soporte para Electrolux Ergorapido",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "debug_last_query": "electrolux ergorapido dock wall",
       "debug_model_tokens": [
         "ergorapido",
@@ -25191,7 +24984,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "electrolux-electrolux-well-q7-accesorios-acc-kit-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -25359,7 +25152,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "electrolux q7 charger",
       "fallback_search_label": "Buscar cargador para Electrolux Well Q7",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -25399,7 +25192,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "aebcd0f0824b13ca"
       ]
@@ -25639,133 +25432,6 @@
         "877d85c3acc6b6e0",
         "eeb00afe6c8bd798"
       ]
-    },
-    "hoover-hoover-h-free-100-accesorios-acc-pet": {
-      "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
-      "badges": [
-        "RELLENAR_BADGES"
-      ],
-      "url": "",
-      "match_type": "fallback_buy_new",
-      "fallback_search_query": "hoover hf100 pet accessory",
-      "fallback_search_label": "Buscar accesorios para Hoover H-Free 100",
-      "updated_at": "2026-10-16",
-      "compatibility_status": "fallback_buy_new",
-      "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "last_attempted_at": "2026-10-16",
-      "ai_rejected_candidate_fingerprints": [
-        "34d44fc7bc964d2c",
-        "45d44fd1576c1ee3",
-        "abb6452f950d79c1"
-      ],
-      "ai_validation_status": "validated",
-      "ai_validation_reason": "Candidate 1 is the best match because its title explicitly mentions 'Pet Hoover Vacuum Cleaner' and the query includes 'hoover hf100 pet accessory'. While the title doesn't specifically mention 'H-Free 100', the presence of 'Hoover' and 'pet accessory' makes it a strong contender. Candidates 2 and 3 are identical to candidate 1 and thus also valid, but candidate 1 is chosen as the representative.",
-      "ai_validation_model": "gemini-2.5-flash-lite",
-      "ai_validation_at": "2026-05-25",
-      "ai_validation_candidate_fingerprint": "470e2a993b8c3cd2",
-      "last_verified_at": "2026-10-13",
-      "live_check_last": "alive:item_page",
-      "live_check_strikes": 0,
-      "needs_url": true,
-      "debug_last_query": "hoover hf100 pet accessory",
-      "debug_model_tokens": [
-        "h-free",
-        "hf100",
-        "hoover"
-      ],
-      "debug_must_include": [
-        "hf100",
-        "pet",
-        "accessory"
-      ],
-      "debug_must_not_include": [
-        "trigger",
-        "switch",
-        "button",
-        "pcb",
-        "board"
-      ],
-      "debug_specific_item_terms": [
-        "pet",
-        "mini",
-        "cepillo",
-        "brush"
-      ],
-      "debug_relaxed_allowed": true,
-      "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "orphaned": true
-    },
-    "hoover-hoover-h-free-100-bateria-bat-std": {
-      "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
-      "badges": [
-        "RELLENAR_BADGES"
-      ],
-      "url": "",
-      "match_type": "fallback_buy_new",
-      "fallback_search_query": "hoover hf100 battery",
-      "fallback_search_label": "Buscar bateria para Hoover H-Free 100",
-      "updated_at": "2026-10-16",
-      "compatibility_status": "fallback_buy_new",
-      "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "last_attempted_at": "2026-10-16",
-      "ai_rejected_candidate_fingerprints": [
-        "06df8349e6b9cebe",
-        "0a097d1fd7155d78",
-        "1a568a0175e20757",
-        "3aaef256fecaf36b",
-        "3d54ad03f809f681",
-        "4d9cdb169eeb2871",
-        "50179a96381aad25",
-        "50553b194fac9092",
-        "79468b4ebfb5df5d",
-        "7cb741e54399fc4a",
-        "8f95e3f4e83f7fcb",
-        "9b0ef00ab587cec1",
-        "bb36368b37ddbf77",
-        "c3ac54deea639eb4",
-        "dca85fca8fdebbce"
-      ],
-      "ai_validation_status": "validated",
-      "ai_validation_reason": "Candidate 4 is the best match because it explicitly mentions 'Hoover' and 'Battery' in the title, and the 'must_include' tokens 'hf100' and 'battery' are present. While it also mentions 'Wall Hanging Stick Vacuum Cleaner', this does not contradict the core requirement of a battery for the Hoover H-Free 100. The other candidates are either too generic or do not contain the specific model identifier 'hf100'.",
-      "ai_validation_model": "gemini-2.5-flash-lite",
-      "ai_validation_at": "2026-05-26",
-      "ai_validation_candidate_fingerprint": "4ea740772bd28b73",
-      "last_verified_at": "2026-10-13",
-      "live_check_last": "alive:item_page",
-      "live_check_strikes": 0,
-      "needs_url": true,
-      "debug_last_query": "hoover hf100 battery",
-      "debug_model_tokens": [
-        "h-free",
-        "hf100",
-        "hoover"
-      ],
-      "debug_must_include": [
-        "hf100",
-        "battery"
-      ],
-      "debug_must_not_include": [
-        "trigger",
-        "switch",
-        "button",
-        "filter",
-        "charger",
-        "dock",
-        "wall mount",
-        "trigger",
-        "switch",
-        "button",
-        "filter",
-        "charger",
-        "dock",
-        "wall mount"
-      ],
-      "debug_specific_item_terms": [
-        "bateria"
-      ],
-      "debug_relaxed_allowed": true,
-      "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "orphaned": true
     },
     "hoover-hoover-h-free-500-accesorios-acc-kit-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -26096,7 +25762,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "hoover hf500 roller fluffy",
       "fallback_search_label": "Buscar cepillo para Hoover H-Free 500",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -26135,7 +25801,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "02c34c253cd2d829"
       ]
@@ -26202,7 +25868,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "hoover hf500 filter pre",
       "fallback_search_label": "Buscar filtro para Hoover H-Free 500",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -26237,7 +25903,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "1ece91db42637572"
       ]
@@ -27852,7 +27518,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "miele hx1 dock wall",
       "fallback_search_label": "Buscar soporte para Miele Triflex HX1",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -27893,7 +27559,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "miele-miele-triflex-hx2-accesorios-acc-kit-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -28104,7 +27770,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "miele hx2 roller",
       "fallback_search_label": "Buscar cepillo para Miele Triflex HX2",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -28143,7 +27809,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "miele-miele-triflex-hx2-cepillo-brush-soft-fluffy": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -30490,7 +30156,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "shark iz201 battery capacity",
       "fallback_search_label": "Buscar bateria para Shark IZ201EU",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -30530,7 +30196,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "5533c5893460b02f",
         "b4287e98e8d2b3ea"
@@ -30730,7 +30396,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "shark iz201 filter pre",
       "fallback_search_label": "Buscar filtro para Shark IZ201EU",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -30771,7 +30437,7 @@
       "ai_validation_model": "gemini-2.5-flash-lite",
       "ai_validation_at": "2026-05-14",
       "ai_validation_candidate_fingerprint": "",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "35ac6af22a9cfa29"
       ]
@@ -31626,7 +31292,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "tineco s5 dock wall",
       "fallback_search_label": "Buscar soporte para Tineco Floor One S5",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -31668,7 +31334,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "3441ab8fa3affbe4"
       ]
@@ -32343,7 +32009,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "aeg 7000 roller",
       "fallback_search_label": "Buscar cepillo para AEG 7000",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -32383,7 +32049,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "6a70468f0589b6c8"
       ]
@@ -33591,7 +33257,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "aeg qx9 roller fluffy",
       "fallback_search_label": "Buscar cepillo para AEG QX9",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -33629,7 +33295,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "819ac022d1de8a5e"
       ]
@@ -33693,7 +33359,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "aeg qx9 dock wall",
       "fallback_search_label": "Buscar soporte para AEG QX9",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -33734,7 +33400,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "19638f19d5f97cfb",
         "e25be5de5e1e0907"
@@ -34256,7 +33922,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "bosch proanimal battery capacity",
       "fallback_search_label": "Buscar bateria para Bosch ProAnimal",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -34294,7 +33960,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "bosch-bosch-proanimal-bateria-bat-std": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -34992,7 +34658,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "bosch unlimited serie 4 filter pre",
       "fallback_search_label": "Buscar filtro para Bosch Unlimited Serie 4",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -35026,7 +34692,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "bosch-bosch-unlimited-serie-4-soporte-dock-wall": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -36854,11 +36520,11 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "dreame l20complete hepa filter",
       "fallback_search_label": "Buscar filtro para Dreame Bot L20 Ultra Complete",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "ai_validation_status": "validated",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "008bafeaa9da1efb",
         "0c64616356221a7b",
@@ -37219,7 +36885,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "dreame z10pro cover accessory",
       "fallback_search_label": "Buscar accesorios para Dreame Z10 Pro",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -37241,7 +36907,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "0652df64b8841337"
       ]
@@ -39194,11 +38860,11 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "dyson outsize charger",
       "fallback_search_label": "Buscar cargador para Dyson Outsize",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "3233636ce22d0214",
         "537e7007bfa13364",
@@ -39519,7 +39185,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "dyson v20 accessory",
       "fallback_search_label": "Buscar accesorios para Dyson V20 Origin",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -39551,7 +39217,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "0216a302ef1aeb9e",
         "03ddf464286e9c1a",
@@ -39889,7 +39555,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "dyson v20 filter pre",
       "fallback_search_label": "Buscar filtro para Dyson V20 Origin",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -39924,7 +39590,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "112dbae9aef2aee9",
         "30e080dbfb1ae9cf",
@@ -46050,7 +45716,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "karcher cv30 roller fluffy",
       "fallback_search_label": "Buscar cepillo para Kärcher CV 30",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -46090,7 +45756,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "476f5e4e36dc80ef"
       ]
@@ -46186,10 +45852,10 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "karcher cv30 filter pre",
       "fallback_search_label": "Buscar filtro para Kärcher CV 30",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "17498ec6f3fee6ae",
         "474dbd9e9e9744f5",
@@ -46597,7 +46263,7 @@
       "fallback_search_label": "Buscar soporte para Kärcher RCV 5",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "debug_last_query": "karcher rcv5 dock base",
       "debug_model_tokens": [
         "rcv5",
@@ -46629,7 +46295,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "karcher-karcher-wd3-accesorios-acc-kit-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -48279,7 +47945,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "karcher wd5 battery",
       "fallback_search_label": "Buscar bateria para Kärcher WD 5",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -48315,7 +47981,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "karcher-karcher-wd5-cargador-charger-eu": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -49247,59 +48913,6 @@
       "ai_rejected_candidate_fingerprints": [
         "dbb5a2901157f143"
       ]
-    },
-    "philips-philips-powercyclone-7-accesorios-acc-pet": {
-      "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
-      "badges": [
-        "RELLENAR_BADGES"
-      ],
-      "url": "",
-      "match_type": "fallback_buy_new",
-      "fallback_search_query": "philips powercyclone 7 pet accessory",
-      "fallback_search_label": "Buscar accesorios para Philips PowerCyclone 7",
-      "updated_at": "2026-10-16",
-      "compatibility_status": "fallback_buy_new",
-      "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
-      "last_attempted_at": "2026-10-16",
-      "ai_rejected_candidate_fingerprints": [
-        "0395a857f3e33002"
-      ],
-      "ai_validation_status": "validated",
-      "ai_validation_reason": "Candidate 3 is the best match because it explicitly mentions 'Philips PowerCyclone 7', 'pet', and 'accessory' in its query, aligning perfectly with the user's request. While the title is generic, the query generated for this candidate is the most specific and relevant.",
-      "ai_validation_model": "gemini-2.5-flash-lite",
-      "ai_validation_at": "2026-05-25",
-      "ai_validation_candidate_fingerprint": "ab2fdbc34e8d504e",
-      "last_verified_at": "2026-10-14",
-      "live_check_last": "alive:item_page",
-      "live_check_strikes": 0,
-      "needs_url": true,
-      "debug_last_query": "philips powercyclone 7 pet accessory",
-      "debug_model_tokens": [
-        "powercyclone",
-        "powercyclone 7",
-        "philips"
-      ],
-      "debug_must_include": [
-        "powercyclone 7",
-        "pet",
-        "accessory"
-      ],
-      "debug_must_not_include": [
-        "trigger",
-        "switch",
-        "button",
-        "pcb",
-        "board"
-      ],
-      "debug_specific_item_terms": [
-        "pet",
-        "mini",
-        "cepillo",
-        "brush"
-      ],
-      "debug_relaxed_allowed": true,
-      "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "orphaned": true
     },
     "proscenic-proscenic-850t-accesorios-robot-cover-accessory": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -52030,7 +51643,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "rowenta 6.60 roller fluffy",
       "fallback_search_label": "Buscar cepillo para Rowenta X-Force Flex 6.60",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -52070,7 +51683,7 @@
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
       "ai_validation_status": "rejected",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "0966b071d566d6da",
         "3cc75de77304ddd7"
@@ -54456,7 +54069,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "tineco s6 battery capacity",
       "fallback_search_label": "Buscar bateria para Tineco Floor One S6",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -54495,7 +54108,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_validation_status": "rejected",
       "ai_rejected_candidate_fingerprints": [
         "d2bc0ac3850ebda4"
@@ -56163,7 +55776,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "tineco pure one x dock wall",
       "fallback_search_label": "Buscar soporte para Tineco Pure One X",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -56204,7 +55817,7 @@
       ],
       "debug_relaxed_allowed": true,
       "debug_failure_stage": "no_candidate_after_exact_and_relaxed",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_validation_status": "rejected",
       "ai_rejected_candidate_fingerprints": [
         "85cd8cefc1f909d1"
@@ -56515,11 +56128,11 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "xiaomi g20 pet accessory",
       "fallback_search_label": "Buscar accesorios para Xiaomi Vacuum Cleaner G20",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "ai_validation_status": "validated",
-      "last_attempted_at": "2026-12-09",
+      "last_attempted_at": "2026-12-15",
       "ai_rejected_candidate_fingerprints": [
         "02d9fa98d9917d11",
         "0c74a214767e588c",
@@ -58212,7 +57825,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "aeg qx8",
       "fallback_search_label": "Ver AEG QX8 nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -58270,7 +57883,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "aeg-aeg-qx9-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -59164,7 +58777,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "cecotec conga 4090",
       "fallback_search_label": "Ver Conga 4090 nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -59222,7 +58835,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "cecotec-conga-4690-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -61396,7 +61009,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "ecovacs deebot n8 pro",
       "fallback_search_label": "Ver DEEBOT N8 Pro+ nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -61455,7 +61068,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "ecovacs-deebot-t10-omni-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -61980,7 +61593,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "irobot roomba i5",
       "fallback_search_label": "Ver Roomba i5 nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -62038,7 +61651,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "rowenta-rowenta-xforce-1560-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -62260,7 +61873,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "xiaomi robot vacuum x10",
       "fallback_search_label": "Ver Xiaomi Robot Vacuum X10+ nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -62319,7 +61932,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "electrolux-electrolux-ergorapido-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -62619,7 +62232,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "ilife a4s pro",
       "fallback_search_label": "Ver ILIFE A4s Pro nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -62678,7 +62291,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "ilife-ilife-a9s-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -62758,7 +62371,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "ilife v5s pro",
       "fallback_search_label": "Ver ILIFE V5s Pro nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -62817,7 +62430,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "ilife-ilife-w400-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -63130,7 +62743,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "irobot roomba combo i5",
       "fallback_search_label": "Ver Roomba Combo i5 nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -63189,7 +62802,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "irobot-roomba-combo-j7-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -63615,7 +63228,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "irobot roomba s9",
       "fallback_search_label": "Ver Roomba s9+ nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -63673,7 +63286,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "karcher-karcher-cv30-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -64162,7 +63775,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "narwal freo",
       "fallback_search_label": "Ver Narwal Freo nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -64220,7 +63833,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "philips-philips-3000-series-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -64510,7 +64123,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "philips speedpro max aqua",
       "fallback_search_label": "Ver Philips SpeedPro Max Aqua nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -64571,7 +64184,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "proscenic-proscenic-850t-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -65655,7 +65268,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "roborock s8 pro ultra",
       "fallback_search_label": "Ver Roborock S8 Pro Ultra nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -65715,7 +65328,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "rowenta-rowenta-x-force-flex-8-60-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -65939,7 +65552,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "rowenta x-force flex 14.60",
       "fallback_search_label": "Ver Rowenta X-Force Flex 14.60 nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -65999,7 +65612,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "rowenta-rowenta-xforce-660-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -66081,7 +65694,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "samsung jet 75",
       "fallback_search_label": "Ver Samsung Jet 75 nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -66140,7 +65753,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "samsung-samsung-jet-90-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -66430,7 +66043,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "shark nv801eu",
       "fallback_search_label": "Ver Shark NV801EU nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "needs_url": true,
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
@@ -66489,7 +66102,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "shark-shark-rv2310wd-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -66641,7 +66254,7 @@
       "match_type": "fallback_buy_new",
       "fallback_search_query": "tineco floor one s5",
       "fallback_search_label": "Ver Tineco Floor One S5 nuevo",
-      "updated_at": "2026-12-09",
+      "updated_at": "2026-12-15",
       "compatibility_status": "fallback_buy_new",
       "compatibility_note": "Sin recambio fiable: mejor ver producto nuevo",
       "needs_url": true,
@@ -66700,7 +66313,7 @@
       ],
       "debug_relaxed_allowed": false,
       "debug_failure_stage": "relaxed_disabled",
-      "last_attempted_at": "2026-12-09"
+      "last_attempted_at": "2026-12-15"
     },
     "tineco-tineco-floor-one-s6-nuevo": {
       "estimated_price_range": "RELLENAR_COSTE_ESTIMADO",
@@ -67613,8 +67226,8 @@
     }
   },
   "ai_validation_budget": {
-    "date": "2026-12-14",
-    "used": 1,
+    "date": "2026-12-15",
+    "used": 0,
     "limit": 450
   }
 }
