@@ -52,14 +52,9 @@ intent: "cepillo"
 3. **Revisa las tapas laterales**: si estan flojas, el rodillo pierde traccion
 4. **No mojes** los cepillos con cerdas de nylon: se deforman al secar
 
-## Compatibilidad cruzada
+## Compatibilidad entre modelos
 
-Algunos rodillos encajan en varios modelos de la misma generacion:
-
-- Dyson V7/V8 comparten rodillo direct-drive y soft roller
-- Dyson V10/V11/V12/V15 comparten el cabezal Motorbar/Fluffy
-- Roborock S5/S6/S7 usan el mismo cepillo principal
-- Cecotec Conga 1090/2090/3090 comparten cepillo lateral
+Que dos aspiradores sean de la misma marca o generacion no confirma que compartan rodillo o cabezal. Comprueba el modelo y la variante exactos, la referencia de la pieza, el ancho y el sistema de anclaje. Da por valida una compatibilidad entre modelos solo si la documentacion del fabricante o el anuncio identifica expresamente ambos modelos y la pieza coincide con la original.
 
 ## Errores comunes
 
