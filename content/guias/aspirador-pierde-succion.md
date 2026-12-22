@@ -61,6 +61,8 @@ Antes de comprar nada, revisa estos puntos en orden:
 
 Primero limpia el filtro y revisa que no haya una obstruccion en el cabezal. Si el filtro sigue saturado o el rodillo esta desgastado despues de esas comprobaciones, consulta la categoria que corresponda a tu maquina:
 
+Para revisar otras causas y comprobaciones propias del modelo, consulta la [guia de problemas frecuentes de Dyson V8](/marcas/dyson/dyson-v8/problemas/).
+
 - [Filtro para Dyson V8](/marcas/dyson/dyson-v8/filtro/): confirma si tu V8 usa filtro de estrella o de pinza antes de elegir un recambio.
 - [Cepillo o rodillo para Dyson V8](/marcas/dyson/dyson-v8/cepillo/): comprueba el tipo de cabezal y la referencia antes de comprar.
 
