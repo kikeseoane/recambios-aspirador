@@ -57,7 +57,7 @@
     {{- $seoTitle = printf "%s: recambios y compatibilidad" .Title -}}
 
   {{- else if and (eq .Type "marcas") .Params.brandKey -}}
-    {{- $seoTitle = printf "Recambios para aspiradores %s: modelos y compatibilidad" .Title -}}
+    {{- $seoTitle = printf "Recambios %s: modelos y piezas compatibles" .Title -}}
 
   {{- else if eq .Section "guias" -}}
     {{- $seoTitle = printf "%s | guia practica de compra y mantenimiento" .Title -}}
@@ -94,7 +94,7 @@
     {{- $desc = printf "Explora las categorías de recambio y los problemas habituales de %s. Comprueba serie, encaje y referencia antes de elegir una pieza." .Title -}}
 
   {{- else if and (eq .Type "marcas") .Params.brandKey -}}
-    {{- $desc = printf "Explora modelos de aspirador %s y consulta sus recambios, problemas frecuentes y guias para comprobar compatibilidad antes de comprar." .Title -}}
+    {{- $desc = printf "Busca tu modelo de aspirador %s y consulta recambios, problemas frecuentes y guias. Comprueba variante y referencia antes de elegir una pieza." .Title -}}
 
   {{- else if eq .Section "guias" -}}
     {{- $desc = printf "Guia practica sobre %s para elegir mejor, evitar incompatibilidades y mantener el equipo sin errores de compra." .Title -}}
