@@ -77,6 +77,7 @@ Estas fichas tienen una oferta compatible registrada para la pieza indicada. Com
 - [Cargador para Dyson V8](/marcas/dyson/dyson-v8/cargador/)
 - [Bateria para Dyson V11](/marcas/dyson/dyson-v11/bateria/)
 - [Bateria para Xiaomi G9](/marcas/xiaomi/xiaomi-g9/bateria/)
+- [Bateria para Xiaomi Vacuum Cleaner G20](/marcas/xiaomi/xiaomi-g20/bateria/): confirma que la etiqueta indique G20 y compara el conector y la referencia de la bateria original; no asumas que sirve para G20 Lite o G20 Max.
 - [Cargador para Xiaomi G9](/marcas/xiaomi/xiaomi-g9/cargador/)
 
 Referencias: [asistencia oficial de Dyson V8](https://www.dyson.es/support/vacuum-cleaners/cordless/v8/star-pre-filter) y [comprobaciones de carga para Xiaomi G20](https://www.mi.com/es/support/faq/details/KA-313061/). Sus indicaciones son específicas de cada modelo y no deben extrapolarse a otros aspiradores.
